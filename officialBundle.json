@@ -1,6 +1,6 @@
 {
   "schema_version": "haven.official-bundle.v4",
-  "built_at": "2026-12-15T16:59:19Z",
+  "built_at": "2026-12-16T07:58:40Z",
   "countries": [
     {
       "country": {
@@ -9,7 +9,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/afghanistan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -33,7 +33,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/albania",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -52,7 +52,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/algeria",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -76,7 +76,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/andorra",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -95,7 +95,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/angola",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -119,7 +119,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/anguilla",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -138,7 +138,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/antarctica-british-antarctic-territory",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -157,7 +157,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -176,7 +176,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/argentina",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -195,7 +195,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/armenia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -219,7 +219,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/aruba",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -238,7 +238,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/australia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -257,7 +257,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/austria",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -276,7 +276,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -304,7 +304,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/bahamas",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "couldnt_check",
       "check_detail": "invalid",
       "advice": null
@@ -316,7 +316,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/bahrain",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -335,7 +335,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/bangladesh",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -359,7 +359,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/barbados",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -378,7 +378,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/belarus",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -402,7 +402,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/belgium",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -421,7 +421,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/belize",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -440,7 +440,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/benin",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -468,7 +468,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/bermuda",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -487,7 +487,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/bhutan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -506,7 +506,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/bolivia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -530,7 +530,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/bonaire-st-eustatius-saba",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "couldnt_check",
       "check_detail": "invalid",
       "advice": null
@@ -542,7 +542,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -561,7 +561,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/botswana",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -580,7 +580,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/brazil",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -604,7 +604,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/british-indian-ocean-territory",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -623,7 +623,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/british-virgin-islands",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -642,7 +642,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/brunei",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -661,7 +661,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/bulgaria",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -680,7 +680,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/burkina-faso",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -704,7 +704,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/burundi",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -728,7 +728,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/cambodia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -752,7 +752,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/cameroon",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -780,7 +780,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/canada",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -799,7 +799,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/cape-verde",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -818,7 +818,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/cayman-islands",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -837,7 +837,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/central-african-republic",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -861,7 +861,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/chad",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -889,7 +889,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/chile",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -908,7 +908,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/china",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -927,7 +927,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/colombia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -951,7 +951,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/comoros",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -970,7 +970,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/congo",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -994,7 +994,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/cook-islands-tokelau-and-niue",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1013,7 +1013,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/costa-rica",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1032,7 +1032,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1056,7 +1056,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/croatia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1075,7 +1075,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/cuba",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1099,7 +1099,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/curacao",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1118,7 +1118,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/cyprus",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1137,7 +1137,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/czechia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1156,7 +1156,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1184,7 +1184,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/denmark",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1203,7 +1203,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/djibouti",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1227,7 +1227,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/dominica",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1246,7 +1246,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/dominican-republic",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1265,7 +1265,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/ecuador",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1289,7 +1289,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/egypt",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1317,7 +1317,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/el-salvador",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1336,7 +1336,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1355,7 +1355,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/eritrea",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1383,7 +1383,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/estonia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1402,7 +1402,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/eswatini",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1421,7 +1421,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/ethiopia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1449,7 +1449,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/falkland-islands",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1468,7 +1468,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/federated-states-of-micronesia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1487,7 +1487,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/fiji",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1506,7 +1506,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/finland",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1525,7 +1525,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/france",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1544,7 +1544,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/french-guiana",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1563,7 +1563,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/french-polynesia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1582,7 +1582,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/gabon",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1601,7 +1601,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/georgia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1625,7 +1625,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/germany",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1644,7 +1644,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/ghana",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1668,7 +1668,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/gibraltar",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1687,7 +1687,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/greece",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1706,7 +1706,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/grenada",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1725,7 +1725,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/guadeloupe",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1744,7 +1744,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/guatemala",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1768,7 +1768,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/guinea",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1787,7 +1787,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1806,7 +1806,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/guyana",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1825,7 +1825,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/haiti",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1849,7 +1849,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/honduras",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1868,7 +1868,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/hong-kong",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1887,7 +1887,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/hungary",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1906,7 +1906,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/iceland",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1925,7 +1925,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/india",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1949,7 +1949,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/indonesia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1968,7 +1968,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/iran",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -1992,7 +1992,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/iraq",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2020,7 +2020,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/ireland",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2039,7 +2039,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/israel",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2067,7 +2067,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/italy",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2086,7 +2086,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/jamaica",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2105,7 +2105,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/japan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2124,7 +2124,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/jordan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2148,7 +2148,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/kazakhstan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2167,7 +2167,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/kenya",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2195,7 +2195,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/kiribati",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2214,7 +2214,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/kosovo",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2233,7 +2233,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/kuwait",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2252,7 +2252,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2271,7 +2271,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/laos",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2295,7 +2295,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/latvia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2314,7 +2314,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/lebanon",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2342,7 +2342,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/lesotho",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2361,7 +2361,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/liberia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2380,7 +2380,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/libya",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2408,7 +2408,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/liechtenstein",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2427,7 +2427,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/lithuania",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2446,7 +2446,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/luxembourg",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2465,7 +2465,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/macao",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2484,7 +2484,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/madagascar",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2503,7 +2503,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/malawi",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2522,7 +2522,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/malaysia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2546,7 +2546,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/maldives",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2565,7 +2565,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/mali",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2589,7 +2589,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/malta",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2608,7 +2608,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/marshall-islands",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2627,7 +2627,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/martinique",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2646,7 +2646,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/mauritania",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2670,7 +2670,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/mauritius",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2689,7 +2689,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/mayotte",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2708,7 +2708,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/mexico",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2732,7 +2732,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/moldova",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2756,7 +2756,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/monaco",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2775,7 +2775,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/mongolia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2794,7 +2794,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/montenegro",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2813,7 +2813,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/montserrat",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2832,7 +2832,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/morocco",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2851,7 +2851,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/mozambique",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2879,7 +2879,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/myanmar",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2907,7 +2907,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/namibia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2926,7 +2926,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/nauru",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "couldnt_check",
       "check_detail": "invalid",
       "advice": null
@@ -2938,7 +2938,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/nepal",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2957,7 +2957,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/netherlands",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2976,7 +2976,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/new-caledonia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -2995,7 +2995,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/new-zealand",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3014,7 +3014,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/nicaragua",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3033,7 +3033,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/niger",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3057,7 +3057,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/nigeria",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3085,7 +3085,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/north-korea",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3109,7 +3109,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/north-macedonia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3128,7 +3128,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/norway",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3147,7 +3147,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/oman",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3166,7 +3166,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/pakistan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3194,7 +3194,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/palau",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3213,7 +3213,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/palestine",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3241,7 +3241,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/panama",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3260,7 +3260,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3284,7 +3284,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/paraguay",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3303,7 +3303,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/peru",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3327,7 +3327,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/philippines",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3351,7 +3351,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/pitcairn-island",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3370,7 +3370,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/poland",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3389,7 +3389,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/portugal",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3408,7 +3408,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/qatar",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3427,7 +3427,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/reunion",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3446,7 +3446,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/romania",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3465,7 +3465,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/russia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3489,7 +3489,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/rwanda",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3513,7 +3513,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/samoa",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3532,7 +3532,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/san-marino",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3551,7 +3551,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3570,7 +3570,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3598,7 +3598,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/senegal",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3617,7 +3617,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/serbia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3636,7 +3636,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/seychelles",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3655,7 +3655,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/sierra-leone",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3674,7 +3674,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/singapore",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3693,7 +3693,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/slovakia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3712,7 +3712,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/slovenia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3731,7 +3731,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/solomon-islands",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3750,7 +3750,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/somalia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3774,7 +3774,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/south-africa",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3793,7 +3793,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/south-georgia-and-south-sandwich-islands",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3812,7 +3812,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/south-korea",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3831,7 +3831,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/south-sudan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3855,7 +3855,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/spain",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3874,7 +3874,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/sri-lanka",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3893,7 +3893,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/st-helena-ascension-and-tristan-da-cunha",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3912,7 +3912,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3931,7 +3931,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/st-lucia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3950,7 +3950,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/st-maarten",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "couldnt_check",
       "check_detail": "invalid",
       "advice": null
@@ -3962,7 +3962,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/st-martin-and-st-barthelemy",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -3981,7 +3981,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/st-pierre-and-miquelon",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4000,7 +4000,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/st-vincent-and-the-grenadines",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4019,7 +4019,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/sudan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4043,7 +4043,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/suriname",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4062,7 +4062,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/sweden",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4081,7 +4081,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/switzerland",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4100,7 +4100,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/syria",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4124,7 +4124,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/taiwan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4143,7 +4143,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/tajikistan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4162,7 +4162,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/tanzania",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4186,7 +4186,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/thailand",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4210,7 +4210,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/the-gambia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4229,7 +4229,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/timor-leste",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4248,7 +4248,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/togo",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4276,7 +4276,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/tonga",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4295,7 +4295,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4314,7 +4314,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/tunisia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4338,7 +4338,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/turkey",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4362,7 +4362,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/turkmenistan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4381,7 +4381,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/turks-and-caicos-islands",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4400,7 +4400,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/tuvalu",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4419,7 +4419,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/uganda",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4438,7 +4438,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/ukraine",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4466,7 +4466,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4485,7 +4485,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/uruguay",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4504,7 +4504,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/usa",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4523,7 +4523,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/uzbekistan",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4542,7 +4542,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/vanuatu",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4561,7 +4561,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/venezuela",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4589,7 +4589,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/vietnam",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4608,7 +4608,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/wallis-and-futuna",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4627,7 +4627,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/western-sahara",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4651,7 +4651,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/yemen",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4675,7 +4675,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/zambia",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4694,7 +4694,7 @@
       },
       "publisher": "Foreign, Commonwealth & Development Office",
       "page_url": "https://www.gov.uk/foreign-travel-advice/zimbabwe",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "advice": {
@@ -4710,195 +4710,162 @@
   "power_cuts": {
     "ukpn": {
       "publisher": "UK Power Networks",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "cuts": [
         {
-          "reference": "INCD-107920-V",
+          "reference": "INCD-106674-V",
           "type": "planned",
           "postcode_sectors": [
-            "SE25 5"
+            "CR0 1"
           ],
           "homes_affected": 0,
-          "description": "We're carrying out work to connect a new property to the electricity network. This connection will provide the property with a safe and reliable electricity supply. As the local electricity network operator in your area, we are responsible for connecting new properties when an electricity supply is requested. To carry out this work safely, we need to temporarily switch off your electricity while this work is completed. It is not safe to carry out this type of work while the electricity network is live. We understand that power interruptions are inconvenient and we will do everything we can to keep disruption to a minimum. This work is taking place in the Saxon Road area.",
-          "message": "We have competed the planned work in your area. There may still be some tidying up to do, and any details have been passed to our Maintenance department, who will attend to it as soon as possible. Please accept our sincere apologies for any inconvenience this may cause."
+          "description": "These works are taking place overnight to minimise disruption to residents and businesses in the area. We are carrying out work to connect a new property to the electricity network. This connection will provide the property with a safe and reliable electricity supply. As the local electricity network operator in your area, we are responsible for connecting new properties when an electricity supply is requested. To carry out this work safely, we need to temporarily switch off your electricity while this work is completed. It is not safe to carry out this type of work while the electricity network is live. We understand that power interruptions are inconvenient and we will do everything we can to keep disruption to a minimum. This work is taking place in the Church Street area.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 17-DEC-2026 03:30:00. Please accept our sincere apologies for any inconvenience this is causing."
         },
         {
-          "reference": "INCD-108469-V",
+          "reference": "INCD-108119-V",
           "type": "planned",
           "postcode_sectors": [
-            "CT4 6"
+            "CT14 8",
+            "CT15 5"
           ],
-          "homes_affected": 148,
-          "description": "To help keep your electricity supply safe and reliable, we regularly inspect and maintain our equipment. As part of this work, we are replacing and upgrading a transformer on an electricity pole due to some customers experiencing voltage issues in your area. This upgrade will help improve the reliability of your electricity supply and reduce the risk of unexpected power cuts in the future. We appreciate some customers may have experienced unplanned power cuts in the last 6 months. To keep everyone safe while we carry out these works, we will need to temporarily turn off your electricity. We are taking extra measures to limit the time your power is off, and we will do our best to cause as little disruption as possible. Doing this will improve the reliability of the electricity network in the future. This work is taking place in the Agester Lane area.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 14:00. Please accept our sincere apologies for any inconvenience this is causing."
+          "homes_affected": 0,
+          "description": "We regularly inspect electrical equipment in your area to help keep your electricity supply safe and reliable. As part of this programme, we will be replacing and upgrading 10 electricity poles and 6 cables. These poles and cables play an important role in helping us deliver a safe and reliable supply to homes and businesses. This work will also reduce the likelihood of unexpected power cuts in the future. We appreciate that some customers may have experienced unplanned power cuts in the last 6 months. To carry out this work safely, we need to temporarily switch off your electricity while we work on the electricity poles and cables. To help reduce the time the power is off, our contractors Avidety will carry out preparation work to erect the new poles on the 15th December, so you may see their vans in the area. This work is taking place in the Church Hill area. A road closure will be in place on the 15th & 16th December, to allow the work to be carried out safely.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 16:30. Please accept our sincere apologies for any inconvenience this is causing."
         },
         {
-          "reference": "INCD-108479-V",
+          "reference": "INCD-108480-V",
           "type": "planned",
           "postcode_sectors": [
             "BN27 4"
           ],
           "homes_affected": 0,
-          "description": "This work was previously scheduled to take place on the 2nd of September 2026 but was cancelled. We are upgrading a piece of equipment called a transformer, following a customer request for a larger electricity supply. To complete the work safely, we need to turn your power off and upgrade the transformer. We will remove the existing one and install a new one on the same day. Once complete this work will adhere to the customer request, ensure our network can uphold the increased electricity usage in your area and it will reduce the risk of you having an unplanned power cut in the future. This work is taking place in the Prinkle Lane area.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 10:30. Please accept our sincere apologies for any inconvenience this is causing."
+          "description": "We're carrying out planned work in your area. For our engineers to carry it out safely they need to turn the power off. We're doing this work as it's essential to provide reliable electricity supplies to your area. We're sorry for any inconvenience caused and thank you for your patience.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 15:15. Please accept our sincere apologies for any inconvenience this is causing."
         },
         {
-          "reference": "INCD-108886-V",
+          "reference": "INCD-113020-C",
+          "type": "planned",
+          "postcode_sectors": [
+            "SG1 3"
+          ],
+          "homes_affected": 0,
+          "description": "We're carrying out work to connect a new supply to the electricity network, following a customer request. This connection will provide the customer with a safe and reliable electricity supply. As the local electricity network operator in your area, we're responsible for connecting new supplies when requested. To carry out this work safely, we need to temporarily switch off your electricity while this work is completed. It is not safe to carry out this type of work while the electricity network is live. We understand that power interruptions are inconvenient and we will do everything we can to keep disruption to a minimum. This work is taking place in the Martins Way area.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 14:00. Please accept our sincere apologies for any inconvenience this is causing."
+        },
+        {
+          "reference": "INCD-113023-C",
+          "type": "planned",
+          "postcode_sectors": [
+            "HP18 9"
+          ],
+          "homes_affected": 0,
+          "description": "We regularly inspect electrical equipment in your area to help keep your electricity supply safe and reliable. As part of this programme, we will be replacing and upgrading 1 electricity pole due to it decaying. These poles play an important role in helping us deliver a safe and reliable supply to homes and businesses. This work will also reduce the likelihood of unexpected power cuts in the future. We appreciate your area has been impacted with unplanned power cuts in the last 6 months. To carry out this work safely, we need to temporarily switch off your electricity while we work on the electricity poles. To help reduce the time the power is off, our engineers may carry out some preparation work before the planned power cut so you may see their vans in the area. This work is taking place in the Salters Lane area.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 12:00. Please accept our sincere apologies for any inconvenience this is causing."
+        },
+        {
+          "reference": "INCD-113029-C",
+          "type": "planned",
+          "postcode_sectors": [
+            "IP14 5",
+            "IP14 6"
+          ],
+          "homes_affected": 0,
+          "description": "We are adjusting a piece of equipment on a transformer. This is due to some properties experiencing voltage issues in your area. Once completed this will improve the reliability of the electricity network and reduce the risk of you having an unplanned power cut in the future. We appreciate that some customers may have experienced unplanned power cuts in the last 6 months. To complete the work safely, we need to turn your power off and adjust the equipment. We will remove the existing one and install a new one on the same day. This work is taking place in the Angel Hill area.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 11:30. Please accept our sincere apologies for any inconvenience this is causing."
+        },
+        {
+          "reference": "INCD-113134-C",
+          "type": "planned",
+          "postcode_sectors": [
+            "NR34 0"
+          ],
+          "homes_affected": 0,
+          "description": "We are upgrading a piece of equipment called a transformer, following a customer request for a new electricity supply. To complete the work safely, we need to turn your power off and upgrade the transformer. Once complete this work will adhere to the customer request, ensure our network can uphold the increased electricity usage in your area and it will reduce the risk of you having an unplanned power cut in the future. We appreciate your area has been impacted with unplanned power cuts in the last 6 months. This work is taking place in the Raveningham Road area.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 14:00. Please accept our sincere apologies for any inconvenience this is causing."
+        },
+        {
+          "reference": "INCD-113269-C",
+          "type": "planned",
+          "postcode_sectors": [
+            "NR14 6"
+          ],
+          "homes_affected": 0,
+          "description": "We regularly inspect electrical equipment in your area to help keep your electricity supply safe and reliable. As part of this programme, we will be replacing and upgrading 3 electricity poles and 3 sections of overhead cables. These poles and cables play an important role in helping us deliver a safe and reliable supply to homes and businesses. This work will also reduce the likelihood of unexpected power cuts in the future. To carry out this work safely, we need to temporarily switch off your electricity while we work on the electricity poles and cables. Due to the amount of work required we will need to switch off your power for a longer period. To help reduce the time the power is off, our engineers may carry out some preparation work before the planned power cut so you may see their vans in the area. This work is taking place in the Norwich Road area.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 14:30. Please accept our sincere apologies for any inconvenience this is causing."
+        },
+        {
+          "reference": "INCD-113271-C",
+          "type": "planned",
+          "postcode_sectors": [
+            "CO10 8",
+            "IP29 4"
+          ],
+          "homes_affected": 0,
+          "description": "We regularly inspect electrical equipment in your area to help keep your electricity supply safe and reliable. As part of this programme, we will be replacing and upgrading 7 electricity poles due to them decaying. These poles play an important role in helping us deliver a safe and reliable supply to homes and businesses. This work will also reduce the likelihood of unexpected power cuts in the future. We appreciate your area has been impacted with unplanned power cuts in the last 6 months. To carry out this work safely, we need to temporarily switch off your electricity while we work on the electricity poles. Due to the amount of work required we will need to switch off your power for a longer period. To help reduce the time the power is off, our contractors Aureos may carry out some preparation work before the planned power cut so you may see their vans in the area. This work is taking place in the Thurston Lane area.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 15:00. Please accept our sincere apologies for any inconvenience this is causing."
+        },
+        {
+          "reference": "INCD-113444-C",
           "type": "unplanned",
           "postcode_sectors": [
-            "TN26 3"
+            "SG14 2"
           ],
-          "homes_affected": 1,
+          "homes_affected": 5,
           "description": "A fault has occurred on an underground electricity cable affecting the local area, we may have to dig up the road to carry out repairs.",
           "message": "We are aware of an incident caused by LV UG Network Fault affecting the electricity supply in your area. Our engineers are dealing with this, but we are sorry we can't give you a time for the restoration of supply at present. Please accept our sincere apologies for any inconvenience this may cause."
         },
         {
-          "reference": "INCD-113019-C",
+          "reference": "INCD-27859-O",
           "type": "planned",
           "postcode_sectors": [
-            "HP16 9",
-            "HP27 0"
+            "CO7 7"
           ],
           "homes_affected": 0,
-          "description": "To help keep your electricity supply safe and reliable, we regularly inspect and maintain our equipment. As part of this work, we are upgrading a transformer. This upgrade will help improve the reliability of your electricity supply and reduce the risk of unexpected power cuts in the future. We appreciate some customers may have experienced unplanned power cuts in the last 6 months. To keep everyone safe while we carry out these works, we will need to temporarily turn off your electricity. We are taking extra measures to limit the time your power is off, and we'll do our best to cause as little disruption as possible. Doing this will improve the reliability of the electricity network in the future. This work is taking place in the East Lane area.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 12:00. Please accept our sincere apologies for any inconvenience this is causing."
+          "description": "Some trees in your area have grown too close to the overhead power lines. If they are not cut back, branches could touch the lines and cause unexpected interruptions to your electricity supply. We appreciate your area has been impacted with unplanned power cuts in the last 6 months. This work has been requested by a 3rd party and will be completed by their appointed tree surgeon. Our engineers need to temporarily switch off your power so a tree surgeon can safely cut back trees near 1 section of overhead power lines. This will help reduce the risk of unexpected power cuts in the future and support a safe, reliable electricity supply. This work is taking place in the John De Bois Hill area.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 11:00. Please accept our sincere apologies for any inconvenience this is causing."
         },
         {
-          "reference": "INCD-113028-C",
+          "reference": "INCD-27914-O",
           "type": "planned",
           "postcode_sectors": [
-            "CO8 5"
+            "LU7 9"
           ],
           "homes_affected": 0,
-          "description": "We are upgrading a piece of equipment called a transformer, following a customer request for a larger electricity supply. To complete the work safely, we need to turn your power off and upgrade the transformer. We will remove the existing one and install a new one on the same day. We appreciate your area has been impacted with unplanned power cuts in the last 6 months. Once complete this work will adhere to the customer request, ensure our network can uphold the increased electricity usage in your area and it will reduce the risk of you having an unplanned power cut in the future. Due to the amount of work required we will need to switch off your power for a longer period. This work is taking place in the Colne Road area.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 15:00. Please accept our sincere apologies for any inconvenience this is causing."
+          "description": "We regularly inspect electrical equipment in your area to help keep your electricity supply safe and reliable. As part of this programme, we will be replacing and upgrading 11 electricity poles. These poles play an important role in helping us deliver a safe and reliable supply to homes and businesses. This work will also reduce the likelihood of unexpected power cuts in the future. We appreciate your area has been impacted with unplanned power cuts in the last 6 months. To maintain your electricity supply during the work, we'll temporarily connect your property to a generator. There will be brief interruptions to your power while it is connected and removed. If you have solar panels, please switch them off to keep them safely isolated. If your system has an 'island mode' (sometimes called backup or standby mode) you can use that instead. This helps prevent any issues during the power cut. This work is taking place in the Hill View Lane area.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 16:00. Please accept our sincere apologies for any inconvenience this is causing."
         },
         {
-          "reference": "INCD-113125-C",
+          "reference": "INCD-27982-O",
           "type": "planned",
           "postcode_sectors": [
-            "NR4 6"
+            "CM6 2"
           ],
           "homes_affected": 0,
-          "description": "We are diverting a section of underground cable. This is linked to the large amount of roadworks that are going on in your area. Our engineers need to temporarily switch off your power so we can safely carry out the work. Due to the amount of work required we will need to switch off your power for a longer period. Once completed this will reduce the risk of you having an unplanned power cut in the future whilst roadworks are being carried out around our network. We appreciate some customers may have experienced unplanned power cuts in the last 6 months. This work is taking place in the Cantley Lane South area.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing."
+          "description": "We are upgrading the electricity network including 7 sections of overhead cables, following a customer request for a new electricity supply. To ensure our engineers can carry out this work safely we will need to temporarily switch off your power. Due to the amount of work required we will need to switch off your power for a longer period. Once complete this work will adhere to the customer request, ensure our network can uphold the increased electricity usage in your area and it will reduce the risk of you having an unplanned power cut in the future. We appreciate some customers may have experienced unplanned power cuts in the last 6 months. This work is taking place in the Woodgates End area. A road closure will be in place to allow this work to be carried out safely. Access to your property will always be provided.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 16:00. Please accept our sincere apologies for any inconvenience this is causing."
         },
         {
-          "reference": "INCD-113127-C",
+          "reference": "INCD-328845-U",
           "type": "planned",
           "postcode_sectors": [
-            "NR4 6"
-          ],
-          "homes_affected": 12,
-          "description": "We are replacing overhead electricity cables in your area with new underground cables and removing 3 electricity poles and 2 overhead cables. This work is taking place to enable a large road redevelopment in the area to take place safely. This work will help improve the reliability of your electricity supply and reduce the likelihood of unexpected power cuts in the future. We appreciate your area has been impacted with unplanned power cuts in the last 6 months. To connect the new underground cables and complete the work safely, we'll need to temporarily switch off your electricity supply. To help reduce the time the power is off, our contractors may carry out some preparation work before the planned power cut. This work is taking place in the Cantley Lane South area.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing."
-        },
-        {
-          "reference": "INCD-113231-C",
-          "type": "planned",
-          "postcode_sectors": [
-            "IP30 0"
+            "CR3 5"
           ],
           "homes_affected": 0,
-          "description": "We regularly inspect electrical equipment in your area to help keep your electricity supply safe and reliable. As part of this programme, we will be replacing and upgrading 5 electricity poles and the associated overhead cables. These poles and cables play an important role in helping us deliver a safe and reliable supply to homes and businesses. This work will also reduce the likelihood of unexpected power cuts in the future. We appreciate your area has been impacted with unplanned power cuts in the last 6 months. Due to the amount of work required we will need to switch off your power for a longer period. To help reduce the time the power is off, our contractors may carry out some preparation work before the planned power cut so you may see their vans in the area. This work is taking place in the North Hill area. A road closure will be in place to allow the work to be carried out safely. Access to your property will always be provided.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing."
+          "description": "We're carrying out work to upgrade the low voltage electricity cables to enable the connection of low carbon technology on the electricity network. This work will improve the reliability of the electricity network and provide the customer with their desired outcome. To carry out this work safely, we need to temporarily switch off your electricity while this work is completed. It is not safe to carry out this type of work while the electricity network is live. We understand that power interruptions are inconvenient and we will do everything we can to keep disruption to a minimum. This work is taking place in the Le Personne Road area. To allow this work to be carried out safely, there will be temporary traffic lights on Le Personne Road and Berkshire Close.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 12:30. Please accept our sincere apologies for any inconvenience this is causing."
         },
         {
-          "reference": "INCD-113409-C",
-          "type": "unplanned",
-          "postcode_sectors": [
-            "CB25 9",
-            "CB6 3"
-          ],
-          "homes_affected": 30,
-          "description": "We're investigating a high voltage overhead electricity line fault which has caused a power cut in the local area.",
-          "message": "We are aware of an incident caused by 11kV OH Fault affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 15-DEC-2026 20:00. Please accept our sincere apologies for any inconvenience this may cause."
-        },
-        {
-          "reference": "INCD-25487-I",
-          "type": "unplanned",
-          "postcode_sectors": [
-            "IP7 7"
-          ],
-          "homes_affected": 3,
-          "description": "Power cut",
-          "message": "We are aware of an incident caused by 11kV OH Fault affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 15-DEC-2026 17:30. Please accept our sincere apologies for any inconvenience this may cause."
-        },
-        {
-          "reference": "INCD-25496-I",
-          "type": "unplanned",
-          "postcode_sectors": [
-            "AL1 4"
-          ],
-          "homes_affected": 5,
-          "description": "A fault has occurred on a piece of our electrical equipment which controls the power to your home.",
-          "message": "We are aware of an incident caused by LV Fuse Replacement/Linking affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 15-DEC-2026 20:00. Please accept our sincere apologies for any inconvenience this may cause."
-        },
-        {
-          "reference": "INCD-27602-O",
+          "reference": "INCD-328875-U",
           "type": "planned",
           "postcode_sectors": [
-            "OX39 4"
+            "TN6 3"
           ],
           "homes_affected": 0,
-          "description": "We regularly inspect electrical equipment in your area to help keep your electricity supply safe and reliable. As part of this programme, we will be replacing and upgrading 3 electricity poles. These poles play an important role in helping us deliver a safe and reliable supply to homes and businesses. This work will also reduce the likelihood of unexpected power cuts in the future. To carry out this work safely, we need to temporarily switch off your electricity while we work on the electricity poles. Due to the amount of work required we will need to switch off your power for a longer period. To help reduce the time the power is off, our contractors Avidety will carry out some preparation work before the planned power cut on the 14th of December so you may see their vans in the area. This work is taking place in the Oakley Road area. Multi way traffic lights will be in place on the 14th and 15th of December to allow the work to be carried out safely.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 16:30. Please accept our sincere apologies for any inconvenience this is causing."
-        },
-        {
-          "reference": "INCD-27842-O",
-          "type": "planned",
-          "postcode_sectors": [
-            "IP13 0"
-          ],
-          "homes_affected": 0,
-          "description": "We are replacing and upgrading a piece of equipment called a transformer. This is due to some properties experiencing voltage issues in your area. Once completed this will improve the reliability of the electricity network, help to resolve the voltage issues and reduce the risk of you having an unplanned power cut in the future. To complete the work safely, we need to turn your power off to replace the equipment. We will remove the existing one and install a new one on the same day. This work is taking place in the Wickham Market Road area.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 14:00. Please accept our sincere apologies for any inconvenience this is causing."
-        },
-        {
-          "reference": "INCD-27965-O",
-          "type": "planned",
-          "postcode_sectors": [
-            "NR11 8"
-          ],
-          "homes_affected": 0,
-          "description": "We regularly inspect electrical equipment in your area to help keep your electricity supply safe and reliable. As part of this programme, we will be replacing and upgrading 9 electricity poles and 13 cables. These poles and cables play an important role in helping us deliver a safe and reliable supply to homes and businesses. This work will also reduce the likelihood of unexpected power cuts in the future. We appreciate that some customers may have experienced unplanned power cuts in the last 6 months. To carry out this work safely, we need to temporarily switch off your electricity while we work on the electricity poles and cables. To help reduce the time the power is off, our contractors may carry out some preparation work on the 14th December, so you may see their vans in the area. This work is taking place near Gimingham Road. A road closure will be in place from the 14th - 15th December, to allow the work to be carried out safely. Access to your property will always be provided.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 16:00. Please accept our sincere apologies for any inconvenience this is causing."
-        },
-        {
-          "reference": "INCD-328846-U",
-          "type": "planned",
-          "postcode_sectors": [
-            "RH5 4",
-            "RH5 5",
-            "RH5 6",
-            "TN28 8"
-          ],
-          "homes_affected": 0,
-          "description": "This shutdown was previously cancelled on the 27th October due to storms. We are upgrading a piece of equipment called a transformer, following a customer request for a larger electricity supply which will support the development of the local area. To complete the work safely, we need to turn your power off and upgrade the transformer. We will remove the existing one and install a new one on the same day. Once complete this work will adhere to the customer request, ensure our network can uphold the increased electricity usage in your area and it will reduce the risk of you having an unplanned power cut in the future. We appreciate some customers may have experienced unplanned power cuts in the last 6 months. This work is taking place near Beare Green Road.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 15:00. Please accept our sincere apologies for any inconvenience this is causing."
-        },
-        {
-          "reference": "INCD-328878-U",
-          "type": "planned",
-          "postcode_sectors": [
-            "TN11 0",
-            "TN2 4"
-          ],
-          "homes_affected": 0,
-          "description": "We need to turn off your power to enable us to safely transfer our network onto a new piece of equipment called a substation along with removing redundant equipment. To ensure our engineers can carry out this work safely we will need to temporarily switch off your power. This essential work helps to provide a reliable electricity supply to your property, will enable new supplies to be connected to the network and reduce the risk of you having an unplanned power cut in the future. This work is taking place in the Half Moon Lane area.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 15:00. Please accept our sincere apologies for any inconvenience this is causing."
-        },
-        {
-          "reference": "INCD-328919-U",
-          "type": "planned",
-          "postcode_sectors": [
-            "ME13 9"
-          ],
-          "homes_affected": 0,
-          "description": "We are adjusting a piece of equipment on a transformer. This is due to some properties experiencing voltage issues in your area. Once completed this will improve the reliability of the electricity network and reduce the risk of you having an unplanned power cut in the future. To complete the work safely, we need to turn your power off and adjust the equipment. We will remove the existing one and install a new one on the same day. This work is taking place in the Crockham Lane area.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 12:00. Please accept our sincere apologies for any inconvenience this is causing."
+          "description": "To help keep your electricity supply safe and reliable, we're replacing and upgrading a faulty transformer on an electricity pole. This upgrade will help improve the reliability of your electricity supply and reduce the risk of unexpected power cuts in the future, we appreciate your area has been impacted with unplanned power cuts in the last 6 months. To carry out this work safely, we will need to temporarily switch off your electricity, as it is not safe to work on electrical equipment while it is live. We will remove the existing transformer and install a new one on the same day. Due to the amount of work required we will need to switch off your power for a longer period. We understand that power interruptions are inconvenient, and we will do everything we can to keep disruption to a minimum. This work is taking place in the Catts Hill area.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 14:00. Please accept our sincere apologies for any inconvenience this is causing."
         },
         {
           "reference": "INCD-422434-J",
@@ -4912,109 +4879,86 @@
           "message": "We are aware of an incident caused by LV UG Network Fault affecting the electricity supply in your area. Our engineers are dealing with this, but we are sorry we can't give you a time for the restoration of supply at present. Please accept our sincere apologies for any inconvenience this may cause."
         },
         {
-          "reference": "INCD-422538-J",
+          "reference": "INCD-422623-J",
           "type": "unplanned",
           "postcode_sectors": [
-            "SE6 4"
+            "E10 5"
           ],
-          "homes_affected": 8,
-          "description": "A fault has occurred on an underground electricity cable affecting the local area, we may have to dig up the road to carry out repairs.",
-          "message": "We are aware of an incident caused by LV UG Network Fault affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 15-DEC-2026 20:30. Please accept our sincere apologies for any inconvenience this may cause."
-        },
-        {
-          "reference": "INCD-422570-J",
-          "type": "unplanned",
-          "postcode_sectors": [
-            "E11 1",
-            "E11 3"
-          ],
-          "homes_affected": 10,
-          "description": "A fault has occurred on an underground electricity cable affecting the local area, we may have to dig up the road to carry out repairs.",
-          "message": "We are aware of an incident caused by LV UG Network Fault affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 15-DEC-2026 19:30. Please accept our sincere apologies for any inconvenience this may cause."
-        },
-        {
-          "reference": "INCD-422602-J",
-          "type": "unplanned",
-          "postcode_sectors": [
-            "SE18 3",
-            "SE18 4"
-          ],
-          "homes_affected": 2,
+          "homes_affected": 0,
           "description": "A fault has occurred on a piece of our electrical equipment which controls the power to your home.",
+          "message": "We are currently experiencing problems with the electricity supply in your area. Our engineers have attended the fault, and have made an emergency repair to restore power to as many premises as possible. It is our intention to return to make a permanent repair as soon as we can. I'm sorry, but we can't give you a time for this at present. Please accept our sincere apologies for any inconvenience this may cause."
+        },
+        {
+          "reference": "INCD-473336-G",
+          "type": "unplanned",
+          "postcode_sectors": [
+            "ME3 9"
+          ],
+          "homes_affected": 0,
+          "description": "A problem on the electricity network is causing power to go on and off in the area.",
           "message": "We are currently experiencing problems with the electricity supply in your area. We are arranging to have engineers investigate the fault. We are sorry we can't give you a time for the restoration of supply at present. Please accept our sincere apologies for any inconvenience this may cause."
         },
         {
-          "reference": "INCD-473175-G",
+          "reference": "INCD-473345-G",
           "type": "unplanned",
           "postcode_sectors": [
-            "ME14 4"
+            "CR3 6"
           ],
-          "homes_affected": 3,
+          "homes_affected": 1,
+          "description": "We've had to turn off power in your area so our engineers can safely carry out emergency repairs to the network.",
+          "message": "We are currently experiencing problems with the electricity supply in your area. We are arranging to have engineers investigate the fault. We are sorry we can't give you a time for the restoration of supply at present. Please accept our sincere apologies for any inconvenience this may cause."
+        },
+        {
+          "reference": "INCD-473353-G",
+          "type": "unplanned",
+          "postcode_sectors": [
+            "BN27 4",
+            "TN21 9"
+          ],
+          "homes_affected": 60,
+          "description": "An underground electricity cable has faulted on our high voltage network, causing an area wide power cut.",
+          "message": "We are aware of an incident caused by 11kV UG Fault affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 16-DEC-2026 12:00. Please accept our sincere apologies for any inconvenience this may cause."
+        },
+        {
+          "reference": "INCD-473354-G",
+          "type": "unplanned",
+          "postcode_sectors": [
+            "ME1 1",
+            "ME1 3"
+          ],
+          "homes_affected": 22,
           "description": "A fault has occurred on an underground electricity cable affecting the local area, we may have to dig up the road to carry out repairs.",
-          "message": "We are aware of an incident caused by LV UG Network Fault affecting the electricity supply in your area. Our engineers are dealing with this, but we are sorry we can't give you a time for the restoration of supply at present. Please accept our sincere apologies for any inconvenience this may cause."
+          "message": "We are aware of an incident caused by LV UG Network Fault affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 16-DEC-2026 13:00. Please accept our sincere apologies for any inconvenience this may cause."
         },
         {
-          "reference": "INCD-473311-G",
+          "reference": "INCD-473357-G",
           "type": "unplanned",
           "postcode_sectors": [
-            "KT2 5"
+            "ME20 7"
+          ],
+          "homes_affected": 6,
+          "description": "An underground electricity cable has faulted on our high voltage network, causing an area wide power cut.",
+          "message": "We are aware of an incident caused by 11kV UG Fault affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 16-DEC-2026 12:00. Please accept our sincere apologies for any inconvenience this may cause."
+        },
+        {
+          "reference": "INCD-473361-G",
+          "type": "unplanned",
+          "postcode_sectors": [
+            "GU21 5"
           ],
           "homes_affected": 0,
-          "description": "A fault has occurred on a piece of our electrical equipment which controls the power to your home.",
-          "message": "We are aware of an incident caused by LV Fuse Replacement/Linking affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 15-DEC-2026 19:30. Please accept our sincere apologies for any inconvenience this may cause."
+          "description": "We're currently investigating a fault on the electricity network which has caused a power cut in the local area.",
+          "message": "We are currently experiencing problems with the electricity supply in your area. Our engineers have attended the fault, and have made an emergency repair to restore power to as many premises as possible. It is our intention to return to make a permanent repair as soon as we can. I'm sorry, but we can't give you a time for this at present. Please accept our sincere apologies for any inconvenience this may cause."
         },
         {
-          "reference": "INCD-473313-G",
-          "type": "unplanned",
-          "postcode_sectors": [
-            "TN13 1"
-          ],
-          "homes_affected": 2,
-          "description": "We've had to turn off power in your area so our engineers can safely carry out emergency repairs to the network.",
-          "message": "We are aware of an incident caused by Emergency Isolation affecting the electricity supply in your area. Our engineers are dealing with this, but we are sorry we can't give you a time for the restoration of supply at present. Please accept our sincere apologies for any inconvenience this may cause."
-        },
-        {
-          "reference": "INCD-473317-G",
-          "type": "unplanned",
-          "postcode_sectors": [
-            "CT4 6"
-          ],
-          "homes_affected": 0,
-          "description": "We've had to turn off power in your area so our engineers can safely carry out emergency repairs to the network.",
-          "message": "We are aware of an incident caused by Emergency Isolation affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 15-DEC-2026 18:30. Please accept our sincere apologies for any inconvenience this may cause."
-        },
-        {
-          "reference": "INCD-652701-Z",
+          "reference": "INCD-649649-Z",
           "type": "planned",
           "postcode_sectors": [
-            "PE15 0"
+            "HP23 6"
           ],
           "homes_affected": 0,
-          "description": "We're carrying out work to connect a new substation to the electricity network, which will enable the connection of new properties in the area. This important work will help support local development and ensure that new customers can receive a safe, secure, and reliable electricity supply. As the local electricity network operator for your area, we are responsible for connecting new properties when an electricity supply is requested. Once completed, the new substation will play an important role in delivering a safe and reliable source of electricity to customers, helping to meet both current and future energy needs in the area. To maintain your electricity supply during the work, we'll temporarily connect your property to a generator. There will be brief interruptions to your power while it is connected and removed. This work is taking place in the Whittlesey Road area.",
-          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by 15-DEC-2026 13:00. Please accept our sincere apologies for any inconvenience this is causing."
-        },
-        {
-          "reference": "INCD-653951-Z",
-          "type": "unplanned",
-          "postcode_sectors": [
-            "EN1 2",
-            "EN1 3",
-            "EN2 6"
-          ],
-          "homes_affected": 0,
-          "description": "Due to a faulty piece of underground network equipment we've had to turn off your power.",
-          "message": "We are aware of an incident caused by Link Box Fault affecting the electricity supply in your area. Our engineers are dealing with this, but we are sorry we can't give you a time for the restoration of supply at present. Please accept our sincere apologies for any inconvenience this may cause."
-        },
-        {
-          "reference": "INCD-654098-Z",
-          "type": "unplanned",
-          "postcode_sectors": [
-            "SS0 0",
-            "SS0 9"
-          ],
-          "homes_affected": 2,
-          "description": "A fault has occurred on an underground electricity cable affecting the local area, we may have to dig up the road to carry out repairs.",
-          "message": "We are aware of an incident caused by LV UG Network Fault affecting the electricity supply in your area. Our engineers are dealing with this, but we are sorry we can't give you a time for the restoration of supply at present. Please accept our sincere apologies for any inconvenience this may cause."
+          "description": "These works were due to take place on the 26th October but were cancelled due to the storms. We regularly inspect electrical equipment in your area to help keep your electricity supply safe and reliable. As part of this programme, we will be replacing and upgrading 4 electricity poles. These poles play an important role in helping us deliver a safe and reliable supply to homes and businesses. This work will also reduce the likelihood of unexpected power cuts in the future. We appreciate your area has been impacted with unplanned power cuts in the last 6 months. Due to the amount of work required we will need to switch off your power for a longer period. To help reduce the time the power is off, our contractors Avidety may carry out some preparation work before the planned power cut so you may see their vans in the area. This work is taking place in the Cholesbury Road area. A road closure will be in place to allow the work to be carried out safely. Access to your property will always be provided.",
+          "message": "The electricity supply to your premises may currently be affected by planned work. You should have received a letter explaining this. We hope to be able to restore your supplies by the planned time of 15:30. Please accept our sincere apologies for any inconvenience this is causing."
         },
         {
           "reference": "INCD-654220-Z",
@@ -5025,52 +4969,62 @@
             "RM5 2",
             "RM5 3"
           ],
-          "homes_affected": 41,
+          "homes_affected": 4,
           "description": "An underground electricity cable has faulted on our high voltage network, causing an area wide power cut.",
-          "message": "We are aware of an incident caused by 11kV UG Fault affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 15-DEC-2026 22:00. Please accept our sincere apologies for any inconvenience this may cause."
+          "message": "We are aware of an incident caused by 11kV UG Fault affecting the electricity supply in your area. Our engineers are dealing with this, but we are sorry we can't give you a time for the restoration of supply at present. Please accept our sincere apologies for any inconvenience this may cause."
         },
         {
-          "reference": "INCD-654246-Z",
+          "reference": "INCD-654282-Z",
           "type": "unplanned",
           "postcode_sectors": [
-            "NR17 2"
+            "CB11 4"
           ],
           "homes_affected": 0,
-          "description": "A fault has occurred on a piece of our electrical equipment which controls the power to your home.",
-          "message": "We are aware of an incident caused by LV Fuse Replacement/Linking affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 15-DEC-2026 20:00. Please accept our sincere apologies for any inconvenience this may cause."
-        },
-        {
-          "reference": "INCD-654249-Z",
-          "type": "unplanned",
-          "postcode_sectors": [
-            "RM16 2",
-            "RM16 4"
-          ],
-          "homes_affected": 0,
-          "description": "Due to a faulty piece of underground network equipment we've had to turn off your power.",
+          "description": "A problem on the electricity network is causing power to go on and off in the area.",
           "message": "We are currently experiencing problems with the electricity supply in your area. We are arranging to have engineers investigate the fault. We are sorry we can't give you a time for the restoration of supply at present. Please accept our sincere apologies for any inconvenience this may cause."
         },
         {
-          "reference": "INCD-654259-Z",
+          "reference": "INCD-654303-Z",
           "type": "unplanned",
           "postcode_sectors": [
-            "IG7 6",
-            "RM4 1",
-            "RM5 2"
+            "HA2 0"
           ],
-          "homes_affected": 366,
-          "description": "We're investigating a high voltage overhead electricity line fault which has caused a power cut in the local area.",
-          "message": "We are currently experiencing problems with the electricity supply in your area. We are arranging to have engineers investigate the fault. We are sorry we can't give you a time for the restoration of supply at present. Please accept our sincere apologies for any inconvenience this may cause."
-        },
-        {
-          "reference": "INCD-84554-N",
-          "type": "unplanned",
-          "postcode_sectors": [
-            "WC1X 0"
-          ],
-          "homes_affected": 0,
+          "homes_affected": 11,
           "description": "A fault has occurred on an underground electricity cable affecting the local area, we may have to dig up the road to carry out repairs.",
-          "message": "We are currently experiencing problems with the electricity supply in your area. We are arranging to have engineers investigate the fault. We are sorry we can't give you a time for the restoration of supply at present. Please accept our sincere apologies for any inconvenience this may cause."
+          "message": "We are aware of an incident caused by LV UG Network Fault affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 16-DEC-2026 10:30. Please accept our sincere apologies for any inconvenience this may cause."
+        },
+        {
+          "reference": "INCD-654309-Z",
+          "type": "unplanned",
+          "postcode_sectors": [
+            "PE14 0",
+            "PE15 0",
+            "PE15 8"
+          ],
+          "homes_affected": 79,
+          "description": "An underground electricity cable has faulted on our high voltage network, causing an area wide power cut.",
+          "message": "We are aware of an incident caused by 11kV UG Fault affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 16-DEC-2026 09:00. Please accept our sincere apologies for any inconvenience this may cause."
+        },
+        {
+          "reference": "INCD-654313-Z",
+          "type": "unplanned",
+          "postcode_sectors": [
+            "CM3 6",
+            "CM9 6"
+          ],
+          "homes_affected": 10,
+          "description": "We're fixing an overhead electricity cable that has been damaged in the local area.",
+          "message": "We are aware of an incident caused by 11KV 3rd Party Overhead Damage affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 16-DEC-2026 11:00. Please accept our sincere apologies for any inconvenience this may cause."
+        },
+        {
+          "reference": "INCD-84388-N",
+          "type": "unplanned",
+          "postcode_sectors": [
+            "IG9 5"
+          ],
+          "homes_affected": 1,
+          "description": "A fault has occurred on an underground electricity cable affecting the local area, we may have to dig up the road to carry out repairs.",
+          "message": "We are currently experiencing problems with the electricity supply in your area. Our engineers have attended the fault, and have made an emergency repair to restore power to as many premises as possible. It is our intention to return to make a permanent repair as soon as we can. I'm sorry, but we can't give you a time for this at present. Please accept our sincere apologies for any inconvenience this may cause."
         },
         {
           "reference": "INCD-84565-N",
@@ -5078,79 +5032,23 @@
           "postcode_sectors": [
             "SE12 9"
           ],
-          "homes_affected": 0,
-          "description": "A fault has occurred on a piece of our electrical equipment which controls the power to your home.",
-          "message": "We are aware of an incident caused by LV Fuse Replacement/Linking affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 15-DEC-2026 20:30. Please accept our sincere apologies for any inconvenience this may cause."
+          "homes_affected": 5,
+          "description": "A fault has occurred on an underground electricity cable affecting the local area, we may have to dig up the road to carry out repairs.",
+          "message": "We are aware of an incident caused by LV UG Network Fault affecting the electricity supply in your area. Our engineers are dealing with this and we estimate that most supplies will be restored by 16-DEC-2026 11:00. Please accept our sincere apologies for any inconvenience this may cause."
         },
         {
-          "reference": "MULT-313c7a00-08b0-40e1-b922-9c4561e65210",
+          "reference": "MULT-05d458e1-1285-4a9b-80f3-e2a1e3ab417f",
           "type": "multiple",
           "postcode_sectors": [
-            "BN27 4"
+            "ME1 1",
+            "ME1 3"
           ],
           "homes_affected": 0,
           "description": "Power cut",
           "message": null
         },
         {
-          "reference": "MULT-3f7a1a81-ab8b-439d-93a1-98cc8d235b2c",
-          "type": "multiple",
-          "postcode_sectors": [
-            "CT4 6"
-          ],
-          "homes_affected": 0,
-          "description": "Power cut",
-          "message": null
-        },
-        {
-          "reference": "MULT-5b64a107-1e6e-4f64-a614-288fb49bc2c5",
-          "type": "multiple",
-          "postcode_sectors": [
-            "CB24 6",
-            "CB24 9",
-            "CB25 9",
-            "CB4 4",
-            "CB4 6",
-            "CB4 8",
-            "CB5 9",
-            "CB6 3"
-          ],
-          "homes_affected": 0,
-          "description": "Power cut",
-          "message": null
-        },
-        {
-          "reference": "MULT-6b6ba650-4213-4a98-95aa-8d8e2564cbf0",
-          "type": "multiple",
-          "postcode_sectors": [
-            "SE12 9"
-          ],
-          "homes_affected": 0,
-          "description": "Power cut",
-          "message": null
-        },
-        {
-          "reference": "MULT-6f8d8644-cddd-46e3-b413-68bcbcd78fc2",
-          "type": "multiple",
-          "postcode_sectors": [
-            "NR11 8"
-          ],
-          "homes_affected": 0,
-          "description": "Power cut",
-          "message": null
-        },
-        {
-          "reference": "MULT-8d016afc-17dc-4790-bfdd-b35928cc9086",
-          "type": "multiple",
-          "postcode_sectors": [
-            "NR4 6"
-          ],
-          "homes_affected": 0,
-          "description": "Power cut",
-          "message": null
-        },
-        {
-          "reference": "MULT-96670b85-cfc8-4af1-a7f4-c6d67063196d",
+          "reference": "MULT-08e56766-eef0-4b1e-8cb6-801981dd8099",
           "type": "multiple",
           "postcode_sectors": [
             "IG7 6",
@@ -5164,7 +5062,98 @@
           "message": null
         },
         {
-          "reference": "MULT-b477af24-e286-448e-bbed-be6f4dd577af",
+          "reference": "MULT-09834737-f664-479c-ad6d-8e15966b4a24",
+          "type": "multiple",
+          "postcode_sectors": [
+            "ME1 1",
+            "ME1 3"
+          ],
+          "homes_affected": 0,
+          "description": "Power cut",
+          "message": null
+        },
+        {
+          "reference": "MULT-82758e41-1271-4bae-bf4e-768aa491c8eb",
+          "type": "multiple",
+          "postcode_sectors": [
+            "NR31 0"
+          ],
+          "homes_affected": 0,
+          "description": "Power cut",
+          "message": null
+        },
+        {
+          "reference": "MULT-9c06c3f7-bca6-442c-a5e6-9fd40e9466a0",
+          "type": "multiple",
+          "postcode_sectors": [
+            "IG10 4",
+            "IG9 5"
+          ],
+          "homes_affected": 0,
+          "description": "Power cut",
+          "message": null
+        },
+        {
+          "reference": "MULT-b616fa86-a408-40c8-b2f5-d25226e58096",
+          "type": "multiple",
+          "postcode_sectors": [
+            "TN18 4",
+            "TN18 5",
+            "TN19 7",
+            "TN32 5",
+            "TN37 7"
+          ],
+          "homes_affected": 0,
+          "description": "Power cut",
+          "message": null
+        },
+        {
+          "reference": "MULT-d58d01b1-0c93-40f2-86c4-ee4f8661e13f",
+          "type": "multiple",
+          "postcode_sectors": [
+            "BN14 7",
+            "BN14 8"
+          ],
+          "homes_affected": 0,
+          "description": "Power cut",
+          "message": null
+        },
+        {
+          "reference": "MULT-e10a8ec1-0a41-440a-aaa9-abf6971538d6",
+          "type": "multiple",
+          "postcode_sectors": [
+            "PE14 0",
+            "PE15 0",
+            "PE15 8"
+          ],
+          "homes_affected": 0,
+          "description": "Power cut",
+          "message": null
+        },
+        {
+          "reference": "MULT-eafc53ed-a5ac-4ac4-885f-6f929981cebb",
+          "type": "multiple",
+          "postcode_sectors": [
+            "IG10 4",
+            "IG9 5"
+          ],
+          "homes_affected": 0,
+          "description": "Power cut",
+          "message": null
+        },
+        {
+          "reference": "MULT-ee28f431-17e0-4394-91ee-bf4d97652e86",
+          "type": "multiple",
+          "postcode_sectors": [
+            "BN27 4",
+            "TN21 9"
+          ],
+          "homes_affected": 0,
+          "description": "Power cut",
+          "message": null
+        },
+        {
+          "reference": "MULT-fde4da22-e7ca-4a94-9550-7912ab94474e",
           "type": "multiple",
           "postcode_sectors": [
             "IG7 6",
@@ -5172,37 +5161,6 @@
             "RM4 1",
             "RM5 2",
             "RM5 3"
-          ],
-          "homes_affected": 0,
-          "description": "Power cut",
-          "message": null
-        },
-        {
-          "reference": "MULT-b6613383-4f61-465e-be5b-3fec94416b8d",
-          "type": "multiple",
-          "postcode_sectors": [
-            "RM16 2",
-            "RM16 4"
-          ],
-          "homes_affected": 0,
-          "description": "Power cut",
-          "message": null
-        },
-        {
-          "reference": "MULT-dddba65a-6915-488e-a047-f38d49199432",
-          "type": "multiple",
-          "postcode_sectors": [
-            "PE15 0"
-          ],
-          "homes_affected": 0,
-          "description": "Power cut",
-          "message": null
-        },
-        {
-          "reference": "MULT-de6db39a-e845-4422-ab60-70459e397e93",
-          "type": "multiple",
-          "postcode_sectors": [
-            "SE25 5"
           ],
           "homes_affected": 0,
           "description": "Power cut",
@@ -5217,42 +5175,32 @@
     },
     "nged": {
       "publisher": "National Grid Electricity Distribution",
-      "last_checked_at": "2026-12-15T16:59:19Z",
+      "last_checked_at": "2026-12-16T07:58:40Z",
       "status": "current",
       "check_detail": "ok",
       "cuts": [
         {
-          "reference": "INCD-121073-l",
+          "reference": "INCD-121149-l",
           "status": "In Progress",
           "planned": "unplanned",
           "postcode_sectors": [
-            "PL27 6"
+            "EX34 7"
           ]
         },
         {
-          "reference": "INCD-121101-l",
+          "reference": "INCD-121159-l",
           "status": "In Progress",
           "planned": "unplanned",
           "postcode_sectors": [
-            "TQ5 8"
+            "PL27 7"
           ]
         },
         {
-          "reference": "INCD-121117-l",
-          "status": "Awaiting",
+          "reference": "INCD-121174-l",
+          "status": "In Progress",
           "planned": "unplanned",
           "postcode_sectors": [
-            "TA8 2",
-            "TA9 3",
-            "TA9 4"
-          ]
-        },
-        {
-          "reference": "INCD-17996-n",
-          "status": "Awaiting",
-          "planned": "unplanned",
-          "postcode_sectors": [
-            "NG23 6"
+            "BS26 2"
           ]
         },
         {
@@ -5264,52 +5212,45 @@
           ]
         },
         {
-          "reference": "INCD-18023-n",
+          "reference": "INCD-18180-n",
           "status": "In Progress",
           "planned": "unplanned",
           "postcode_sectors": [
-            "DE11 0"
+            "LE15 9",
+            "NN17 3"
           ]
         },
         {
-          "reference": "INCD-18027-n",
+          "reference": "INCD-18193-n",
           "status": "In Progress",
           "planned": "unplanned",
           "postcode_sectors": [
-            "NG25 0"
+            "S42 6"
           ]
         },
         {
-          "reference": "INCD-18104-n",
+          "reference": "INCD-33176-e",
           "status": "In Progress",
           "planned": "unplanned",
           "postcode_sectors": [
-            "DE11 0"
+            "SA5 4"
           ]
         },
         {
-          "reference": "INCD-18112-n",
+          "reference": "INCD-67048-f",
           "status": "In Progress",
           "planned": "unplanned",
           "postcode_sectors": [
-            "NG9 6"
+            "SA67 7",
+            "SA67 8"
           ]
         },
         {
-          "reference": "INCD-366626-f",
+          "reference": "INCD-67053-f",
           "status": "In Progress",
           "planned": "unplanned",
           "postcode_sectors": [
-            "SY6 6",
-            "SY6 7"
-          ]
-        },
-        {
-          "reference": "INCD-67017-f",
-          "status": "In Progress",
-          "planned": "unplanned",
-          "postcode_sectors": [
-            "SA34 0"
+            "CF5 1"
           ]
         },
         {
@@ -5321,67 +5262,29 @@
           ]
         },
         {
-          "reference": "INCD-80225-p",
-          "status": "In Progress",
-          "planned": "unplanned",
-          "postcode_sectors": [
-            "B17 9"
-          ]
-        },
-        {
-          "reference": "INCD-80265-p",
-          "status": "In Progress",
-          "planned": "unplanned",
-          "postcode_sectors": [
-            "WV15 6"
-          ]
-        },
-        {
-          "reference": "INCD-80317-p",
+          "reference": "INCD-80387-p",
           "status": "Awaiting",
           "planned": "unplanned",
           "postcode_sectors": [
-            "ST19 9"
+            "B32 1"
           ]
         },
         {
-          "reference": "INCD-80321-p",
+          "reference": "INCD-80408-p",
+          "status": "In Progress",
+          "planned": "unplanned",
+          "postcode_sectors": [
+            "WS11 1"
+          ]
+        },
+        {
+          "reference": "INCD-80420-p",
           "status": "Awaiting",
           "planned": "unplanned",
           "postcode_sectors": [
-            "DY5 3"
-          ]
-        },
-        {
-          "reference": "INCD-80333-p",
-          "status": "In Progress",
-          "planned": "unplanned",
-          "postcode_sectors": [
-            "GL18 2"
-          ]
-        },
-        {
-          "reference": "INCD-80336-p",
-          "status": "In Progress",
-          "planned": "unplanned",
-          "postcode_sectors": [
-            "B31 4"
-          ]
-        },
-        {
-          "reference": "INCD-80339-p",
-          "status": "In Progress",
-          "planned": "unplanned",
-          "postcode_sectors": [
-            "B5 5"
-          ]
-        },
-        {
-          "reference": "INCD-80342-p",
-          "status": "Awaiting",
-          "planned": "unplanned",
-          "postcode_sectors": [
-            "ST15 8"
+            "WS11 0",
+            "WS11 1",
+            "WS11 8"
           ]
         }
       ],
@@ -5394,7 +5297,7 @@
   },
   "threat_level": {
     "publisher": "MI5",
-    "last_checked_at": "2026-12-15T16:59:19Z",
+    "last_checked_at": "2026-12-16T07:58:40Z",
     "status": "current",
     "check_detail": "ok",
     "level": {
@@ -5412,7 +5315,7 @@
   },
   "ncsc_news": {
     "publisher": "National Cyber Security Centre",
-    "last_checked_at": "2026-12-15T16:59:19Z",
+    "last_checked_at": "2026-12-16T07:58:40Z",
     "status": "current",
     "check_detail": "ok",
     "items": [
@@ -5458,5 +5361,5 @@
     "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "statement": "Contains public sector information licensed under the Open Government Licence v3.0."
   },
-  "bundle_hash": "sha256:v1:023ea81e13f0a664612871343e10c21800cc2233e88436a5c9010d52db49d5a7"
+  "bundle_hash": "sha256:v1:2c0cd6fccc7dde0d3a55f09563bc09c9bafe0fb536a4f83574b980889c080e3e"
 }
